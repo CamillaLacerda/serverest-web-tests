@@ -4,9 +4,27 @@
 
 Testes automatizados da loja virtual [ServeRest](https://front.serverest.dev) pelo navegador, com Selenium e cenários escritos em português com Cucumber. Os cenários estão em [`src/test/resources/features`](src/test/resources/features).
 
-**[Ver o último relatório Allure](https://camillalacerda.github.io/serverest-web-tests/)**
-
 A API da mesma loja é testada em outro projeto: [serverest-api-tests](https://github.com/CamillaLacerda/serverest-api-tests).
+
+## Resultados
+
+| Grupo | Cenários | Passaram |
+|---|---|---|
+| Login | 5 | 5 |
+| Cadastro | 4 | 4 |
+| Produtos | 4 | 4 |
+| Lista de compras | 4 | 4 |
+| **Total** | **17** | **17** |
+
+Resultado da [execução na `main` em 31/12/2026](https://github.com/CamillaLacerda/serverest-web-tests/actions/runs/53016127404). O relatório é publicado de novo a cada mudança na `main`: **[ver o relatório mais recente](https://camillalacerda.github.io/serverest-web-tests/)**.
+
+O cenário que reproduz o [defeito encontrado](#defeito-encontrado) fica fora dessa conta.
+
+![Resumo do relatório Allure: 17 cenários executados e 17 aprovados](docs/imagens/relatorio-resumo.png)
+
+Cada cenário mostra os passos em português, na ordem em que foram executados:
+
+![Passos do cenário de exclusão de produto no relatório Allure, todos aprovados](docs/imagens/relatorio-exclusao-de-produto.png)
 
 ## Exemplo de cenário
 
