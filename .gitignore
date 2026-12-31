@@ -1,0 +1,7 @@
+target/
+ambiente/front/
+.allure/
+allure-results/
+.idea/
+*.iml
+.vscode/
