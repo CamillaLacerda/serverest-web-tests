@@ -19,6 +19,10 @@ Cenário: Senha errada não permite entrar
   E continuo na página de login
 ```
 
+## Defeito encontrado
+
+Diminuir a última unidade de um produto não o tira da lista de compras. Os passos, a causa provável e o cenário que reproduz o defeito estão no [registro de defeitos](docs/defeitos.md).
+
 ## Tecnologias
 
 Java 21, Maven, Selenium WebDriver, Cucumber (Gherkin), JUnit, RestAssured, Allure Report e GitHub Actions.
@@ -51,6 +55,7 @@ No PowerShell, use `.\mvnw.cmd` no lugar de `sh mvnw`.
 |---|---|
 | Ver o navegador durante os testes | `"-Dheadless=false"` |
 | Rodar só um grupo | `"-Dcucumber.filter.tags=@login"` |
+| Rodar só o cenário do defeito | `"-Dcucumber.filter.tags=@defeito-conhecido"` |
 
 ## Organização
 
